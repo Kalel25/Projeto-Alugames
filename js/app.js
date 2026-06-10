@@ -19,6 +19,10 @@ function alterarStatus(id){
         }
 
     } else {
+        let continuarAlugar = confirm ('Deseja alugar o jogo?');
+        if(continuarAlugar == true){
+       
+
         imagem.classList.toggle('dashboard__item__img--rented');
         botao.classList.toggle('dashboard__item__button--return');
         console.log(`${nomeDoJogo.textContent} foi alugado.`);
@@ -31,5 +35,5 @@ function alterarStatus(id){
     correcaoAlugar = totalAlugados > 1? 'alugados.' : 'alugado.';
 
     console.log(`${totalAlugados} ${correcaoPluralJogo} ${correcaoVerbo} ${correcaoAlugar}`);
-
+    }
 }
